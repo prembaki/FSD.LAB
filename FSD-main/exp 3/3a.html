@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML5 Semantic Elements Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+    }
+    header, footer {
+      padding: 10px;
+      text-align: center;
+      border: 1px solid #000;
+    }
+    main {
+      display: flex;
+      padding: 10px;
+    }
+    article {
+      flex: 3;
+      margin-right: 10px;
+      padding: 10px;
+      border: 1px solid #000;
+    }
+    aside {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #000;
+    }
+    figure {
+      margin: 10px 0;
+      text-align: center;
+    }
+    figcaption {
+      font-size: 0.9em;
+    }
+    section {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Website</h1>
+    <p>Learning Semantic HTML5 Tags</p>
+  </header>
+  <nav>
+    <a href="#"> Home</a>
+    <a href="#"> Articles</a>
+    <a href="#"> Contact</a>
+  </nav>
+  <main>
+    <article>
+      <header>
+        <h2>Understanding Semantic HTML</h2>
+        <p><span><b>Published:</b></span> September 2025</p>
+      </header>
+      <section>
+        <h3>What is Semantic HTML?</h3>
+        <p>Semantic HTML introduces meaning to the web page rather than just presentation. 
+        For example, the <code>&lt;article&gt;</code> tag defines independent content, while 
+        <code>&lt;aside&gt;</code> contains related information.</p>
+      </section>
+      <section>
+        <h3>Using Figures</h3>
+        <figure>
+          <img src="https://wanderlustphotosblog.com/wp-content/uploads/2019/04/africa-2265801_960_720.webp" alt="Placeholder Image" height="400" width="400">
+          <figcaption>An example image with a caption using &lt;figure&gt; and &lt;figcaption&gt;</figcaption>
+        </figure>
+      </section>
+      <footer>
+        <p>Written by DEVIL</p>
+      </footer>
+    </article>
+    <aside>
+      <h3>Related Links</h3>
+      <ul>
+        <li><a href="#">Learn HTML5</a></li>
+        <li><a href="#">CSS Basics</a></li>
+        <li><a href="#">Web Accessibility</a></li>
+      </ul>
+    </aside>
+  </main>
+  <footer>
+    <p>&copy; 2025 My Website. All rights reserved.</p>
+  </footer>
+</body>
+</html>
